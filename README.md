@@ -64,6 +64,7 @@ Light-weight (Minimal) OS for running containers.
 ### Monitoring
 
 - [cAdvisor](https://github.com/google/cadvisor)
+- [KubeStellar Console](https://console.kubestellar.io) - Open source AI-powered multi-cluster Kubernetes dashboard with real-time observability and AI-guided operations. CNCF Sandbox project.
 
 ### PaaS 
 
